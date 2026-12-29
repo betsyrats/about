@@ -15,10 +15,10 @@ $\color{#FFD1DF}{\textsf{betty wu – cs + physics}}$
 <h2>$\color{#FFD1DF}{\textsf{♡ \, a b o u t \, m e}}$</h2>
 
 - junior @ prince of wales
-- building a skincare app
+- building apps
 - prez @ VIBS -> <a href="https://vibslearn.org">website</a>
 - marketing @ OMF, PTY, YMAA
-- art, piano, skiing ♡
+- art, piano, skiing, coding, poetry ♡
 
 <h2>$\color{#FFD1DF}{\textsf{♡ \, t e c h \, s t a c k \, .ᐟ}}$</h2>
 
